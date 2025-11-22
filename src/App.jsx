@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Search, Plus, Trash2, Edit3, Globe, Home, MapPin, X, Save, Bell, ChevronDown, Train, Loader2, AlertCircle, CheckCircle } from 'lucide-react';
 
 const API_URL = 'https://housing-search-backend-production.up.railway.app';
-const USER_ID = 'demo-user-123';
+const USER_ID = 'd12a7fee-9194-4054-9f96-805aa7b0faca';
 
 const translations = {
   fr: {
